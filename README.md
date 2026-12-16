@@ -8,6 +8,9 @@
 
 <br/><br/>
 
+<a href="https://vishnu-surya-teja-portfolio.vercel.app/">
+  <img src="https://img.shields.io/badge/Portfolio-0F6E56?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>&nbsp;
 <a href="https://linkedin.com/in/vishnu-surya-teja-veeraganti-1b172827a">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>&nbsp;
@@ -18,7 +21,11 @@
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
-<br/><br/>
+<br/>
+
+**🌐 Portfolio:** [vishnu-surya-teja-portfolio.vercel.app](https://vishnu-surya-teja-portfolio.vercel.app/)
+
+<br/>
 
 <img src="https://komarev.com/ghpvc/?username=VishnuSuryaTejaa&label=Profile+Views&color=0F6E56&style=flat-square" />
 <img src="https://img.shields.io/github/followers/VishnuSuryaTejaa?label=Followers&style=flat-square&color=185FA5&labelColor=0D1117" />
@@ -63,9 +70,26 @@ I'm an AI/ML Engineer who works at the gap between what foundation models can do
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+
+### 🎙️ [TalentOps](https://github.com/VishnuSuryaTejaa/TalentOps) — AI-Assisted Hiring Platform · [Live](https://talentops-eight.vercel.app)
+
+An end-to-end hiring platform: hiring managers request roles, recruiters publish jobs and review AI-screened applications, candidates take a spoken AI interview in the browser, and hiring managers decide from an evidence-based scorecard.
+
+**How it works:** a LangGraph screening pipeline and specialist agents (resume parser, interviewer, evaluator, debrief, hiring assistant) on a FastAPI backend. Every competency rating is tied to quotes checked against the interview transcript, and a fairness view compares pass rates across candidate groups at each hiring stage.
+
+<img src="https://img.shields.io/badge/LangGraph-Agents-0F6E56?style=flat-square&labelColor=0D1117" />
+<img src="https://img.shields.io/badge/FastAPI-Backend-009688?style=flat-square&labelColor=0D1117" />
+<img src="https://img.shields.io/badge/Groq-LLM_%2B_Whisper-F55036?style=flat-square&labelColor=0D1117" />
+<img src="https://img.shields.io/badge/Supabase-pgvector-3ECF8E?style=flat-square&labelColor=0D1117" />
+<img src="https://img.shields.io/badge/React-Vite-61DAFB?style=flat-square&labelColor=0D1117" />
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
-### 🤖 [Vorkos](https://github.com/VishnuSuryaTejaa/vorkos) — Agentic Job Aggregator
+### 🤖 [Vorkos](https://github.com/VishnuSuryaTejaa/vorkos) — Agentic Job Aggregator · [Live](https://vorkos.vercel.app)
 
 Built because manually searching, filtering, and matching job postings consumed hours daily. Full discovery-to-ranking pipeline that automates everything up to the apply step.
 
@@ -257,8 +281,20 @@ Consistent delivery: UI/UX design through backend logic through AI integration t
 
 <table>
 <tr>
-<td width="16%" align="center" valign="top"><br/><b>Nov 2024</b><br/>↕<br/><b>Sep 2025</b></td>
+<td width="16%" align="center" valign="top"><br/><b>Jun 2026</b><br/>↕<br/><b>Aug 2026</b></td>
 <td width="84%" valign="top">
+
+#### 🤖 AIML Intern · Altrosyn `Remote`
+Designed and built TalentOps end to end: an AI recruitment system with 5 LangGraph agents, a FastAPI backend and Supabase/pgvector state. Built a native voice interview pipeline on the Gemini Live API, a session broker so agents never talk over each other, an extractive evaluation where every competency score must cite a validated verbatim transcript quote, and a Fairness & Bias Lens that correlates candidate cohorts with question difficulty.
+
+`Python` `FastAPI` `LangGraph` `Gemini Live API` `Supabase` `pgvector`
+
+</td>
+</tr>
+<tr><td colspan="2"><br/></td></tr>
+<tr>
+<td align="center" valign="top"><br/><b>Nov 2024</b><br/>↕<br/><b>Sep 2025</b></td>
+<td valign="top">
 
 #### 🏢 Full-Stack AI Developer · Mallurus Industry Pvt Ltd `Remote`
 Shipped 6+ production web applications — SPAs, e-commerce platforms, AI-integrated experiences. Deployed a Groq-powered chatbot to a live client site. Delivered consistently end-to-end: UI/UX design through backend through AI integration through deployment.
