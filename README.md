@@ -285,9 +285,7 @@ Consistent delivery: UI/UX design through backend logic through AI integration t
 <td width="84%" valign="top">
 
 #### 🤖 AIML Intern · Altrosyn `Remote`
-Designed and built TalentOps end to end: an AI recruitment system with 5 LangGraph agents, a FastAPI backend and Supabase/pgvector state. Built a native voice interview pipeline on the Gemini Live API, a session broker so agents never talk over each other, an extractive evaluation where every competency score must cite a validated verbatim transcript quote, and a Fairness & Bias Lens that correlates candidate cohorts with question difficulty.
-
-`Python` `FastAPI` `LangGraph` `Gemini Live API` `Supabase` `pgvector`
+Owned the AI core of AetherNexus in a three-person team: a simulator where an AI agent monitors three cloud regions and repairs incidents, asking for human approval on the most severe ones. Designed its MCP tool layer with Zod validation, and built API failover between OpenRouter and Groq.
 
 </td>
 </tr>
