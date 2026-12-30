@@ -281,7 +281,7 @@ Consistent delivery: UI/UX design through backend logic through AI integration t
 
 <table>
 <tr>
-<td width="16%" align="center" valign="top"><br/><b>Jun 2026</b><br/>↕<br/><b>Aug 2026</b></td>
+<td width="16%" align="center" valign="top"><br/><b>1 Jun 2026</b><br/>↕<br/><b>31 Jul 2026</b><br/>(2 months)</td>
 <td width="84%" valign="top">
 
 #### 🤖 AIML Intern · Altrosyn `Remote`
